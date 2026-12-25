@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://global-copy-studio.local/schemas/data-schema.json",
+  "title": "Global Copy Studio Unified Knowledge & Strategy Data Schema",
+  "description": "Extensible schema for markets, platforms, industries, glossary terms, marketing hooks, CTA templates, and expression replacements.",
+  "type": "object",
+  "definitions": {
+    "recommendationLevel": {
+      "type": "string",
+      "enum": ["high", "medium", "contextual"]
+    },
+    "marketStrategyEntry": {
+      "type": "object",
+      "required": ["id", "expression", "zhNote", "language", "scenario", "recommendation", "avoidScenario"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "expression": { "type": "string", "minLength": 1 },
+        "zhNote": { "type": "string", "minLength": 1 },
+        "language": { "type": "string", "minLength": 2 },
+        "scenario": { "type": "string", "minLength": 1 },
+        "recommendation": { "$ref": "#/definitions/recommendationLevel" },
+        "avoidScenario": { "type": "string", "minLength": 1 }
+      }
+    },
+    "marketConfig": {
+      "type": "object",
+      "required": [
+        "id",
+        "regionId",
+        "regionNameZh",
+        "countryNameZh",
+        "countryNameEn",
+        "defaultLanguage",
+        "supportedLanguages",
+        "positioningZh",
+        "consumerPreferences",
+        "communicationTraits",
+        "expressionTendencies",
+        "recommendedTone",
+        "preferredStructures",
+        "commonVocabulary",
+        "avoidExpressions",
+        "recommendedCtas",
+        "culturalNotes",
+        "localLanguageNotes",
+        "assumptionNoteZh",
+        "strategies"
+      ],
+      "properties": {
+        "id": { "type": "string" },
+        "regionId": {
+          "type": "string",
+          "enum": ["north_america", "europe", "east_asia", "southeast_asia", "other_intl"]
+        },
+        "strategies": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/marketStrategyEntry" }
+        }
+      }
+    },
+    "platformStructure": {
+      "type": "object",
+      "required": ["id", "nameZh", "hookPattern", "bodyFlow", "ctaPlacement", "zhNote", "language", "scenario", "recommendation", "avoidScenario"],
+      "properties": {
+        "id": { "type": "string" },
+        "nameZh": { "type": "string" },
+        "hookPattern": { "type": "string" },
+        "bodyFlow": { "type": "string" },
+        "ctaPlacement": { "type": "string" },
+        "zhNote": { "type": "string" },
+        "language": { "type": "string" },
+        "scenario": { "type": "string" },
+        "recommendation": { "$ref": "#/definitions/recommendationLevel" },
+        "avoidScenario": { "type": "string" }
+      }
+    },
+    "glossaryTerm": {
+      "type": "object",
+      "required": [
+        "id",
+        "industryId",
+        "zh",
+        "en",
+        "otherLanguages",
+        "definitionZh",
+        "scenario",
+        "recommendedExpression",
+        "avoidExpression",
+        "language",
+        "recommendation",
+        "avoidScenario"
+      ],
+      "properties": {
+        "id": { "type": "string" },
+        "industryId": { "type": "string" },
+        "zh": { "type": "string" },
+        "en": { "type": "string" },
+        "otherLanguages": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "hookTemplate": {
+      "type": "object",
+      "required": ["id", "text", "zhNote", "language", "marketIds", "platformIds", "industryIds", "style", "scenario", "recommendation", "avoidScenario"]
+    },
+    "ctaTemplate": {
+      "type": "object",
+      "required": ["id", "text", "zhNote", "language", "marketIds", "platformIds", "goal", "scenario", "recommendation", "avoidScenario"]
+    },
+    "replacementRule": {
+      "type": "object",
+      "required": ["id", "badExpression", "betterExpression", "language", "category", "zhNote", "scenario", "recommendation", "avoidScenario"]
+    }
+  }
+}

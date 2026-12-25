@@ -1,0 +1,310 @@
+{
+  "demoDefaultInput": {
+    "sourceContent": "我们专注于高品质定制门窗，提供多种材质和尺寸选择，兼顾美观、隔音和节能，让每个家庭拥有更舒适的居住环境。",
+    "industryId": "windows_doors",
+    "industryMarketingMode": "foreign_trade_home",
+    "brandOrProductName": "",
+    "targetAudience": "普通消费者",
+    "contentGoal": "产品推广",
+    "expressionStyle": "专业可信",
+    "creativityLevel": "balanced",
+    "selectedMarketIds": ["us", "de", "jp", "sg"],
+    "selectedPlatformIds": ["youtube", "tiktok", "instagram", "xiaohongshu", "douyin"],
+    "factAnchors": {
+      "coreSpecs": "支持多种材质与定制尺寸，兼顾建筑美观、日常隔音与室内节能体验",
+      "targetScenes": "住宅翻新、新房封窗、临街卧室隔音升级、别墅与公寓落地窗定制",
+      "brandPositioning": "专注实用性能与家居舒适体验的高品质定制门窗方案提供方",
+      "forbiddenClaims": "不虚构具体分贝数值、不虚构认证编号、不承诺绝对静音或固定电费节省比例"
+    }
+  },
+  "samplePrompts": [
+    {
+      "id": "sample_selling_point",
+      "labelZh": "产品卖点",
+      "industryId": "windows_doors",
+      "industryModeId": "foreign_trade_home",
+      "brandName": "",
+      "audience": "普通消费者",
+      "goal": "产品推广",
+      "style": "专业可信",
+      "content": "我们专注于高品质定制门窗，提供多种材质和尺寸选择，兼顾美观、隔音和节能，让每个家庭拥有更舒适的居住环境。"
+    },
+    {
+      "id": "sample_brand_intro",
+      "labelZh": "品牌介绍",
+      "industryId": "whole_house_custom",
+      "industryModeId": "foreign_trade_home",
+      "brandName": "NordicLine Living",
+      "audience": "高消费群体",
+      "goal": "品牌曝光",
+      "style": "高级质感",
+      "content": "我们是一家专注现代极简全屋定制的设计制造团队，坚持实用收纳与温润材质的平衡，从空间量尺、方案深化到落地安装全程透明衔接，服务注重长期居住品质的家庭。"
+    },
+    {
+      "id": "sample_video_topic",
+      "labelZh": "视频主题",
+      "industryId": "software_ai",
+      "industryModeId": "ai_saas",
+      "brandName": "Global Copy Studio",
+      "audience": "专业人士",
+      "goal": "知识分享",
+      "style": "直接有冲击力",
+      "content": "为什么同一条产品卖点直接翻译成外语发海外社媒几乎没人看？今天用一套跨境内容工作流拆解：怎么按美、德、日、新四国文化习惯重构标题、正文和行动引导。"
+    },
+    {
+      "id": "sample_promo",
+      "labelZh": "促销活动",
+      "industryId": "beauty_skincare",
+      "industryModeId": "cross_border_beauty",
+      "brandName": "Dew Veil",
+      "audience": "年轻群体",
+      "goal": "促进购买",
+      "style": "轻松自然",
+      "content": "换季上新礼遇开启：清爽水感修护精华推出旅行便携套装，吸收轻盈不黏腻，适合早晚通勤与出差随身维稳。本周选购正装即可加享同系列体验装，先试再决定。"
+    },
+    {
+      "id": "sample_opinion",
+      "labelZh": "观点分享",
+      "industryId": "personal_brand",
+      "industryModeId": "personal_ip",
+      "brandName": "",
+      "audience": "创业者",
+      "goal": "用户互动",
+      "style": "故事叙述",
+      "content": "做外贸和跨境内容三年，我越来越觉得：决定海外客户愿不愿意回复你的，不是文案写得多华丽，而是你有没有在第一句话里讲清楚“这东西能帮他在具体场景下省什么麻烦”。"
+    }
+  ],
+  "globalComparisons": [
+    {
+      "id": "cmp_windows_noise",
+      "industryId": "windows_doors",
+      "industryModeId": "foreign_trade_home",
+      "titleZh": "同一卖点「隔音节能定制门窗」的全球表达对照",
+      "sellingPointZh": "高品质定制门窗：隔音、节能、多材质与尺寸定制",
+      "sourceDemoText": "我们专注于高品质定制门窗，提供多种材质和尺寸选择，兼顾美观、隔音和节能，让每个家庭拥有更舒适的居住环境。",
+      "entries": [
+        {
+          "marketId": "us",
+          "countryNameZh": "美国",
+          "platformId": "youtube",
+          "platformNameZh": "YouTube",
+          "language": "en-US",
+          "focusLabelZh": "问题解决 & 实用收益",
+          "sampleCopy": "Tired of street noise and drafty rooms disrupting your home? See how custom-fitted windows improve everyday quiet and comfort without compromising curb appeal.",
+          "zhMeaning": "厌倦了街边噪音和漏风影响居家舒适感？看看按尺寸定制的门窗如何在兼顾外观的同时，带来更安静舒适的日常体验。",
+          "whyItWorksZh": "美国受众偏爱开篇直击生活困扰，随后给出清晰的功能价值与外观兼顾方案，避免泛泛抒情。"
+        },
+        {
+          "marketId": "de",
+          "countryNameZh": "德国",
+          "platformId": "instagram",
+          "platformNameZh": "Instagram",
+          "language": "de-DE",
+          "focusLabelZh": "工程品质 & 材料与节能结构",
+          "sampleCopy": "Maßgefertigte Fenster- und Türsysteme für ruhiges Wohnen und durchdachte Energieeffizienz. Verschiedene Materialien und präzise Passform – gebaut für langlebigen Wohnkomfort.",
+          "zhMeaning": "为安静居住与审慎节能打造的定制门窗系统。多种材质与精准贴合设计，着眼长久耐用的居家舒适体验。",
+          "whyItWorksZh": "德语市场看重“量身精密制造”“材料选择”“耐用性与节能逻辑”，语气克制严谨，反感浮夸口号。"
+        },
+        {
+          "marketId": "jp",
+          "countryNameZh": "日本",
+          "platformId": "instagram",
+          "platformNameZh": "Instagram",
+          "language": "ja-JP",
+          "focusLabelZh": "生活细节 & 安心定制体验",
+          "sampleCopy": "心地よい静けさと穏やかな室温を、毎日の暮らしに。お住まいの空間やサイズに合わせて素材から丁寧に選べるオーダー窓・ドアをご提案します。",
+          "zhMeaning": "把舒适的宁静与柔和室温融入每一天的生活。根据您居所的空间与尺寸，从材质开始细致甄选的定制门窗方案。",
+          "whyItWorksZh": "日本受众重视日常氛围、礼貌措辞以及“贴合自家空间细致定制”的服务安心感，而不是强硬推销。"
+        },
+        {
+          "marketId": "sg",
+          "countryNameZh": "新加坡",
+          "platformId": "tiktok",
+          "platformNameZh": "TikTok",
+          "language": "en-SG",
+          "focusLabelZh": "热带居家场景 & 实用舒适",
+          "sampleCopy": "Living near a busy road with the AC running all day? Custom-sized acoustic and heat-reducing windows make your home noticeably calmer and cooler for daily family life.",
+          "zhMeaning": "住在主干道旁又整天开空调？按户型定制的隔音隔热窗，让全家日常居家更安静清凉。",
+          "whyItWorksZh": "新加坡高密度居住与常年冷气环境让“降噪+锁冷”极具共鸣，表达轻快直接、贴近真实组屋/公寓生活。"
+        },
+        {
+          "marketId": "cn",
+          "countryNameZh": "中国大陆",
+          "platformId": "xiaohongshu",
+          "platformNameZh": "小红书",
+          "language": "zh-CN",
+          "focusLabelZh": "装修避坑痛点 & 居住体验",
+          "sampleCopy": "装修选门窗真别只看颜值！入住后才知道，隔音和隔热直接决定每天睡得好不好。不同户型洞口按需定制尺寸和材质，美观与实用其实可以同时兼顾。",
+          "zhMeaning": "以过来人装修经验切入，提醒关注颜值背后的隔音隔热与按户型定制价值。",
+          "whyItWorksZh": "小红书用户偏好真实装修复盘与“别踩坑”视角，先建立生活痛点共鸣，再自然带出定制方案。"
+        }
+      ],
+      "takeawayZh": "同一个产品卖点，在美国侧重“解决痛点与舒适收益”，在德国侧重“精准定制与耐用节能”，在日本侧重“静谧日常与细致服务”，在新加坡侧重“热带冷气房实用场景”，在小红书则侧重“装修过来人避坑”。（注：以上为可调整的默认市场假设，实际发布可根据细分布局灵活微调。）"
+    },
+    {
+      "id": "cmp_skincare_serum",
+      "industryId": "beauty_skincare",
+      "industryModeId": "cross_border_beauty",
+      "titleZh": "同一卖点「清爽水感保湿修护精华」的全球表达对照",
+      "sellingPointZh": "清爽不黏腻、吸收快、换季与熬夜后温和保湿维稳",
+      "sourceDemoText": "这款轻感保湿修护精华采用清爽水感质地，上脸吸收快不黏腻，适合换季干燥与熬夜后日常维稳，帮助肌肤保持柔润透亮状态。",
+      "entries": [
+        {
+          "marketId": "us",
+          "countryNameZh": "美国",
+          "platformId": "tiktok",
+          "platformNameZh": "TikTok",
+          "language": "en-US",
+          "focusLabelZh": "质地反差 & 省时日常步骤",
+          "sampleCopy": "If you skip hydrating serums because they feel heavy under makeup, watch how fast this watery formula sinks in—clean hydration for dry, tired skin with zero sticky residue.",
+          "zhMeaning": "如果你因为妆前太黏而跳过保湿精华，看看这款水感质地吸收有多快——为干燥疲惫肌提供清爽保湿，毫无黏腻残留。",
+          "whyItWorksZh": "美国 TikTok 喜欢前 3 秒点出常见困扰（妆前搓泥黏腻）并用直观质地演示抓住注意力。"
+        },
+        {
+          "marketId": "jp",
+          "countryNameZh": "日本",
+          "platformId": "instagram",
+          "platformNameZh": "Instagram",
+          "language": "ja-JP",
+          "focusLabelZh": "细腻触感 & 换季温和呵护",
+          "sampleCopy": "みずみずしく角質層までなじむ、軽やかな使い心地。季節の変わり目や忙しい日の夜にも、べたつかず穏やかにうるおいを整える毎日の一本です。",
+          "zhMeaning": "水润轻盈易吸收的使用感。在换季或忙碌的夜晚，不黏腻地温和调理水分平衡的每日护肤之选。",
+          "whyItWorksZh": "日本护肤消费者非常看重触感描述（みずみずしい/べたつかない）与克制合规的表述。"
+        },
+        {
+          "marketId": "kr",
+          "countryNameZh": "韩国",
+          "platformId": "instagram",
+          "platformNameZh": "Instagram",
+          "language": "ko-KR",
+          "focusLabelZh": "轻薄水光感 & 叠涂友好",
+          "sampleCopy": "끈적임 없이 산뜻하게 스며드는 워터리 텍스처. 환절기 건조함과 지친 피부 컨디션을 가볍게 정돈해, 메이크업 전에도 부담 없이 촉촉한 바탕을 만들어줍니다.",
+          "zhMeaning": "清爽无黏腻渗透的水感质地，轻柔整理换季干燥与疲惫肤况，妆前叠涂也毫无负担地打造水润底妆。",
+          "whyItWorksZh": "韩国美妆受众格外关注“叠涂负担感”与“妆前水润服帖度”。"
+        },
+        {
+          "marketId": "cn",
+          "countryNameZh": "中国大陆",
+          "platformId": "xiaohongshu",
+          "platformNameZh": "小红书",
+          "language": "zh-CN",
+          "focusLabelZh": "熬夜换季场景 & 肤感实话",
+          "sampleCopy": "讨厌涂完精华糊一脸的姐妹可以看看这种水感质地：拍开化水很快吸收，换季空调房和熬夜后拿来日常保湿维稳很省心，后续叠防晒也不容易打架。",
+          "zhMeaning": "从讨厌黏腻肤感的共鸣出发，落脚到空调房/熬夜/叠涂防晒的具体日常细节。",
+          "whyItWorksZh": "小红书护肤内容重真实肤感细节与后续搭配兼容性，克制不夸大疗效更易获得收藏。"
+        }
+      ],
+      "takeawayZh": "美妆出海切忌把“维稳修护”做成夸大功效承诺。美国重妆前爽利体验，日本重温和细腻触感，韩国重轻薄叠涂与水润打底，小红书重生活场景与防晒搭配实用度。"
+    },
+    {
+      "id": "cmp_saas_workflow",
+      "industryId": "software_ai",
+      "industryModeId": "ai_saas",
+      "titleZh": "同一卖点「跨文化多平台文案工作台」的全球表达对照",
+      "sellingPointZh": "本地优先、一次输入按各国文化和平台规则生成多语言内容并保留中文对照",
+      "sourceDemoText": "我们的本地优先多平台文案工作台支持一次输入产品卖点，按不同国家文化习惯和社媒平台结构生成多语言发布方案，并保留中文对照与修改逻辑，帮助跨境团队减少反复改稿。",
+      "entries": [
+        {
+          "marketId": "us",
+          "countryNameZh": "美国",
+          "platformId": "x",
+          "platformNameZh": "X (Twitter)",
+          "language": "en-US",
+          "focusLabelZh": "反常识观点 & 工作流效率",
+          "sampleCopy": "Translating your marketing copy word-for-word is why international campaigns fall flat. One product brief should adapt to local buyer psychology and platform structure—locally, without vendor lock-in.",
+          "zhMeaning": "逐字翻译营销文案正是海外投放哑火的原因。一份产品资料应当按本地买家心理与平台结构重构——而且本地优先、无平台绑定。",
+          "whyItWorksZh": "美国 X 平台 SaaS 受众喜欢先抛清晰判断，再给出“本地优先、无锁定”的硬核价值点。"
+        },
+        {
+          "marketId": "de",
+          "countryNameZh": "德国",
+          "platformId": "linkedin",
+          "platformNameZh": "LinkedIn",
+          "language": "de-DE",
+          "focusLabelZh": "数据可控 & 结构化流程",
+          "sampleCopy": "Internationale Content-Anpassung statt bloßer Übersetzung: Ein Local-First-Workflow strukturiert Produktfakten nach Markt- und Plattformlogik – Ihre Daten bleiben standardmäßig lokal im Browser.",
+          "zhMeaning": "跨文化内容适配而非简单翻译：本地优先工作流按市场与平台逻辑重组产品事实——您的数据默认仅保留在本地浏览器。",
+          "whyItWorksZh": "德国 B2B 用户高度敏感数据隐私（GDPR 意识）与结构严谨性，强调 Local-First 能立刻拉升信任。"
+        },
+        {
+          "marketId": "jp",
+          "countryNameZh": "日本",
+          "platformId": "x",
+          "platformNameZh": "X (Twitter)",
+          "language": "ja-JP",
+          "focusLabelZh": "减少返工 & 清晰说明理由",
+          "sampleCopy": "海外向けSNS投稿を直訳だけで済ませていませんか？国別の表現習慣と媒体構成に沿って整理し、意図の解説も確認できるため、チーム内の確認・修正負担を減らせます。",
+          "zhMeaning": "海外社媒发文还在只靠直译吗？按各国表达习惯与平台结构整理，并可核对修改意图说明，帮助减轻团队内部审核返工负担。",
+          "whyItWorksZh": "日本企业团队非常重视“内部确认/禀议顺畅”与“为什么这样改的清晰说明”。"
+        },
+        {
+          "marketId": "cn",
+          "countryNameZh": "中国大陆",
+          "platformId": "wechat_channels",
+          "platformNameZh": "微信视频号",
+          "language": "zh-CN",
+          "focusLabelZh": "跨境降本提效 & 团队落地",
+          "sampleCopy": "跨境运营最耗时间的往往不是写第一稿，而是同一个产品要分别改出美、德、日和国内不同平台的版本。把市场策略和平台结构沉淀成工作台，新人也能少走弯路。",
+          "zhMeaning": "聚焦外贸/跨境老板与运营团队关心的反复改稿成本与新人上手标准化。",
+          "whyItWorksZh": "视频号商业受众看重实际管理痛点、团队复刻性与稳健专业感。"
+        }
+      ],
+      "takeawayZh": "AI/SaaS 出海不能只喊“智能高效”：美国看重反常识与个人提效，德国看重本地隐私与流程严谨，日本看重审核透明与减少团队返工，国内视频号看重团队落地与降本。"
+    },
+    {
+      "id": "cmp_personal_ip",
+      "industryId": "personal_brand",
+      "industryModeId": "personal_ip",
+      "titleZh": "同一卖点「出海内容不是翻译而是场景重构」的全球表达对照",
+      "sellingPointZh": "海外社媒转化低常源于直接照搬国内话术，应按当地生活场景重构卖点",
+      "sourceDemoText": "很多中小品牌做海外社媒总觉得转化差，其实问题不在翻译不准，而在于把同一套国内促销话术直接搬去不同文化市场。先把卖点按当地生活场景拆开，内容互动率会有明显改观。",
+      "entries": [
+        {
+          "marketId": "us",
+          "countryNameZh": "美国",
+          "platformId": "x",
+          "platformNameZh": "X (Twitter)",
+          "language": "en-US",
+          "focusLabelZh": "直截了当洞察 & 实操拆解",
+          "sampleCopy": "Most cross-border brands don't have a translation problem—they have a context problem. Copy that converts in one market sounds pushy in another. Rebuild around the buyer's daily routine first.",
+          "zhMeaning": "多数跨境品牌的问题不是翻译，而是语境错位。在一个市场好用的话术，到另一个市场可能显得冒犯。先围绕买家日常场景重建表达。",
+          "whyItWorksZh": "短句对比有力，信息密度高，极易引发北美运营与创始人转评。"
+        },
+        {
+          "marketId": "tw",
+          "countryNameZh": "中国台湾",
+          "platformId": "instagram",
+          "platformNameZh": "Instagram",
+          "language": "zh-TW",
+          "focusLabelZh": "温和经验分享 & 实用质感",
+          "sampleCopy": "經營海外社群時，翻譯到位往往只是起點。真正讓受眾停下來的，是你是否用他們熟悉的生活情境說出產品價值。試著先拆解使用場景，再決定怎麼下標題，互動感會完全不同。",
+          "zhMeaning": "用自然温和的繁体中文口吻分享出海社群心得，强调生活情境与受众共鸣。",
+          "whyItWorksZh": "台湾受众习惯自然细腻的口吻与“經營/社群/受眾/情境”等在地用词，避免生硬说教。"
+        },
+        {
+          "marketId": "sg",
+          "countryNameZh": "新加坡",
+          "platformId": "linkedin",
+          "platformNameZh": "LinkedIn",
+          "language": "en-SG",
+          "focusLabelZh": "多语区域视角 & 务实复盘",
+          "sampleCopy": "Running campaigns across APAC taught me one practical lesson: copy doesn't travel well when it stays stuck in one market's promo habits. Reframing the same benefit around local daily context consistently earns better conversations.",
+          "zhMeaning": "做亚太跨市场投放学到的一条务实经验：困在单一市场促销习惯里的文案很难跨区生效。按当地日常语境重述同一卖点，总能换来更高质量的对话。",
+          "whyItWorksZh": "新加坡职场与区域负责人对 APAC 跨区适配话题极具共鸣，语气专业务实。"
+        },
+        {
+          "marketId": "cn",
+          "countryNameZh": "中国大陆",
+          "platformId": "douyin",
+          "platformNameZh": "抖音",
+          "language": "zh-CN",
+          "focusLabelZh": "3 秒反差钩子 & 接地气拆解",
+          "sampleCopy": "发海外社媒没互动，真不是你英语翻译错了！最大的坑，是把国内那套打折喊麦直接翻成英文发出去。记住这一步：先把产品卖点放进老外每天遇到的具体场景里讲，互动立刻不一样。",
+          "zhMeaning": "强节奏口播开场打破常见误区，用直白口语讲清“场景重构”的核心动作。",
+          "whyItWorksZh": "抖音需要前 3 秒快速抓住注意力，并把抽象营销概念讲成一听就懂的动作。"
+        }
+      ],
+      "takeawayZh": "个人 IP 观点出海，核心不是换壳，而是根据当地社群沟通温度调整“观点锋芒”：美国 X 要犀利简短，台湾 IG 要温和细致，新加坡 LinkedIn 要区域务实，大陆抖音要节奏清晰抓耳。"
+    }
+  ]
+}

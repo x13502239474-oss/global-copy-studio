@@ -1,0 +1,233 @@
+{
+  "marketingModes": [
+    {
+      "id": "foreign_trade_home",
+      "nameZh": "外贸 / 家居建材模式",
+      "subtitleZh": "产品参数 · 工程案例 · 品质证明 · B2B/高端家装询盘",
+      "badgeZh": "B2B & 高客单",
+      "defaultIndustryId": "windows_doors",
+      "defaultAudience": "企业采购商",
+      "defaultGoal": "获取询盘",
+      "defaultTone": "专业可信",
+      "focusDimensions": ["结构参数与材料规格", "工程实景与落地交付能力", "气候适配与长期耐用性", "定制流程与售后保障"],
+      "proofAnchors": ["实测指标（如 Uw 传热系数/声学衰减范围，仅引用用户提供数据）", "材质结构与五金体系", "定制尺寸与安装交付流程"],
+      "ctaStyleZh": "低压力专业沟通（索取规格手册、预约方案评估、发送尺寸获取报价）",
+      "recommendedPlatforms": ["youtube", "instagram", "xiaohongshu", "wechat_channels", "linkedin"],
+      "recommendedMarkets": ["us", "de", "jp", "sg"],
+      "sampleInputZh": "我们专注于高品质定制门窗，提供多种材质和尺寸选择，兼顾美观、隔音和节能，让每个家庭拥有更舒适的居住环境。",
+      "promptDirectivesZh": [
+        "优先呈现结构材质、性能维度与定制交付边界，避免空洞形容词。",
+        "欧美市场强调实用收益、气候节能与耐用标准；德语区强调工程结构与精度；日文区强调静音居住细节与施工安心感。",
+        "不虚构 CE/NFRC/ISO 认证编号或具体分贝数值，仅基于用户给出的真实信息重构。"
+      ],
+      "templatePackVersion": "1.0.0"
+    },
+    {
+      "id": "cross_border_beauty",
+      "nameZh": "跨境电商 / 美妆护肤模式",
+      "subtitleZh": "使用场景 · 真实肤感 · 视觉卖点 · 种草与购买转化",
+      "badgeZh": "DTC & 转化",
+      "defaultIndustryId": "beauty_skincare",
+      "defaultAudience": "普通消费者",
+      "defaultGoal": "促进购买",
+      "defaultTone": "轻松自然",
+      "focusDimensions": ["早晚具体使用场景与步骤", "质地触感与视觉呈现", "成分温和度与肤质适配", "理性种草与真实体感"],
+      "proofAnchors": ["成分定位与使用感受", "日常痛点对比场景", "便携/包装/用量设计"],
+      "ctaStyleZh": "轻引导试用与探索（了解适合你的色号/肤质、收藏对比、点击查看搭配）",
+      "recommendedPlatforms": ["tiktok", "instagram", "xiaohongshu", "douyin"],
+      "recommendedMarkets": ["us", "jp", "kr", "sg"],
+      "sampleInputZh": "这款轻感保湿修护精华采用清爽水感质地，上脸吸收快不黏腻，适合换季干燥与熬夜后日常维稳，帮助肌肤保持柔润透亮状态。",
+      "promptDirectivesZh": [
+        "聚焦质地体验、使用时机与情绪共鸣，避免医疗级功效承诺与绝对化用词。",
+        "避免虚假个人亲测故事，改用场景代入与理性成分/质地说明。",
+        "适配短视频视觉节奏与图文种草的清晰分段。"
+      ],
+      "templatePackVersion": "1.0.0"
+    },
+    {
+      "id": "ai_saas",
+      "nameZh": "AI / SaaS 软件模式",
+      "subtitleZh": "效率提升 · 功能演示 · 工作流场景 · 竞品差异与价值",
+      "badgeZh": "PLG & 增长",
+      "defaultIndustryId": "software_ai",
+      "defaultAudience": "专业人士",
+      "defaultGoal": "产品推广",
+      "defaultTone": "直接有冲击力",
+      "focusDimensions": ["旧工作流耗时痛点", "具体操作步骤与即时产出", "与通用工具的差异化边界", "隐私安全与上手门槛"],
+      "proofAnchors": ["明确的工作流步骤拆解", "真实场景产出示例", "本地化/协作/可导出等客观特性"],
+      "ctaStyleZh": "低门槛体验驱动（免费体验模板、收藏工作流清单、评论领取场景案例）",
+      "recommendedPlatforms": ["x", "youtube", "linkedin", "xiaohongshu", "wechat_channels"],
+      "recommendedMarkets": ["us", "uk", "de", "jp"],
+      "sampleInputZh": "我们的本地优先多平台文案工作台支持一次输入产品卖点，按不同国家文化习惯和社媒平台结构生成多语言发布方案，并保留中文对照与修改逻辑，帮助跨境团队减少反复改稿。",
+      "promptDirectivesZh": [
+        "用具体工作流替代空泛的 AI 概念词，直击操作前后的时间与质量差异。",
+        "X/YouTube 强调信息密度与方法论；欧洲市场主动说明本地数据留存与可控性。",
+        "绝不编造“效率提升 10 倍”等无依据量化数据。"
+      ],
+      "templatePackVersion": "1.0.0"
+    },
+    {
+      "id": "personal_ip",
+      "nameZh": "个人 IP / 自媒体模式",
+      "subtitleZh": "鲜明观点 · 真实经历视角 · 干货方法论 · 粉丝深度互动",
+      "badgeZh": "影响力 & 信任",
+      "defaultIndustryId": "personal_brand",
+      "defaultAudience": "创业者",
+      "defaultGoal": "涨粉引流",
+      "defaultTone": "故事叙述",
+      "focusDimensions": ["反常识切入或真实观察", "可复用的方法框架", "克制真诚的个人视角", "开放式讨论与共鸣提问"],
+      "proofAnchors": ["结构化经验拆解", "常见误区对比", "可直接照做的清单步骤"],
+      "ctaStyleZh": "对话与关注导向（评论区聊聊你的做法、收藏备用、关注看下一期拆解）",
+      "recommendedPlatforms": ["x", "youtube", "xiaohongshu", "douyin", "wechat_channels"],
+      "recommendedMarkets": ["us", "cn", "tw", "sg"],
+      "sampleInputZh": "很多中小品牌做海外社媒总觉得转化差，其实问题不在翻译不准，而在于把同一套国内促销话术直接搬去不同文化市场。先把卖点按当地生活场景拆开，内容互动率会有明显改观。",
+      "promptDirectivesZh": [
+        "保留“活人感”和克制的观点锋芒，杜绝客服腔与硬广口吻。",
+        "用“误区→拆解→可执行建议”的结构建立专业信任，避免虚构个人战绩。",
+        "结尾设置自然、具体的评论互动问题，而不是机械求赞。"
+      ],
+      "templatePackVersion": "1.0.0"
+    }
+  ],
+  "industries": [
+    {
+      "id": "windows_doors",
+      "nameZh": "门窗定制",
+      "nameEn": "Custom Windows & Doors",
+      "descriptionZh": "断桥铝、系统门窗、隔音隔热玻璃、五金与非标尺寸定制交付。",
+      "marketingModeId": "foreign_trade_home",
+      "coreValueAngles": ["静音降噪体验", "隔热节能舒适度", "型材五金耐用结构", "按建筑立面非标定制"],
+      "typicalPainPoints": ["临街噪音影响休息", "冬冷夏热空调耗电高", "漏风渗水与五金松动", "非标洞口难匹配"],
+      "complianceCautions": ["不得虚构隔音分贝值与传热系数", "不得捏造欧盟 CE / 北美 NFRC 证书"]
+    },
+    {
+      "id": "home_building",
+      "nameZh": "家居建材",
+      "nameEn": "Home & Building Materials",
+      "descriptionZh": "瓷砖、卫浴、地板、灯饰、五金及工程装修配套材料。",
+      "marketingModeId": "foreign_trade_home",
+      "coreValueAngles": ["耐用抗磨损品质", "空间美学搭配", "施工便捷与稳定供货", "环保选材与易打理"],
+      "typicalPainPoints": ["色差与实物落差", "潮湿开裂变形", "工期延误与售后难"],
+      "complianceCautions": ["环保等级与防火等级仅可引用已验证信息"]
+    },
+    {
+      "id": "whole_house_custom",
+      "nameZh": "全屋定制",
+      "nameEn": "Whole-House Customization",
+      "descriptionZh": "定制衣柜、橱柜、护墙板、收纳系统与空间一体化设计。",
+      "marketingModeId": "foreign_trade_home",
+      "coreValueAngles": ["空间利用率提升", "风格统一视觉整洁", "五金阻尼顺滑耐用", "量尺到安装省心落地"],
+      "typicalPainPoints": ["小户型收纳杂乱", "板材异味担忧", "增项不透明与交期拖延"],
+      "complianceCautions": ["避免零甲醛等绝对化承诺，改用合规板材与透明工艺描述"]
+    },
+    {
+      "id": "cross_border_ecom",
+      "nameZh": "跨境电商",
+      "nameEn": "Cross-Border E-Commerce",
+      "descriptionZh": "面向海外消费市场的 DTC 独立站、亚马逊/TikTok Shop 爆品与品牌出海。",
+      "marketingModeId": "cross_border_beauty",
+      "coreValueAngles": ["高频痛点直观解决", "开箱体验与细节质感", "明确差异化卖点", "高性价比日常升级"],
+      "typicalPainPoints": ["同质化严重难突围", "海外信任门槛高", "退货率与预期不符"],
+      "complianceCautions": ["不制造虚假倒计时与虚构库存紧缺", "不虚构买家好评数量"]
+    },
+    {
+      "id": "beauty_skincare",
+      "nameZh": "美妆护肤",
+      "nameEn": "Beauty & Skincare",
+      "descriptionZh": "面部护理、彩妆、个护香氛与日常护肤方案。",
+      "marketingModeId": "cross_border_beauty",
+      "coreValueAngles": ["温和清爽肤感", "细分肤质与场景适配", "成分透明安心", "自然妆效与便携体验"],
+      "typicalPainPoints": ["厚重闷痘不吸收", "换季泛红敏感", "妆容卡粉脱妆"],
+      "complianceCautions": ["严格避免医疗治疗宣称、几天根治或无依据临床数据"]
+    },
+    {
+      "id": "fashion_apparel",
+      "nameZh": "服装时尚",
+      "nameEn": "Fashion & Apparel",
+      "descriptionZh": "通勤女装、功能户外服饰、基础款穿搭、鞋包配饰。",
+      "marketingModeId": "cross_border_beauty",
+      "coreValueAngles": ["版型修饰与舒适面料", "一衣多穿场景延展", "细节剪裁与耐洗不易变形", "审美表达与质感平衡"],
+      "typicalPainPoints": ["网购版型不合身", "面料起球闷热", "日常搭配费时"],
+      "complianceCautions": ["面料成分与尺码指引需保持真实准确"]
+    },
+    {
+      "id": "consumer_electronics",
+      "nameZh": "3C 数码",
+      "nameEn": "Consumer Electronics & 3C",
+      "descriptionZh": "智能穿戴、音频耳机、充电外设、桌搭硬件与便携数码。",
+      "marketingModeId": "ai_saas",
+      "coreValueAngles": ["即插即用稳定性", "续航与便携减负", "工业设计手感", "多设备兼容效率"],
+      "typicalPainPoints": ["多设备线材杂乱", "电量焦虑与发热", "连接断续延迟"],
+      "complianceCautions": ["功率、续航与防水等级不可超出真实规格"]
+    },
+    {
+      "id": "food_beverage",
+      "nameZh": "食品饮料",
+      "nameEn": "Food & Beverage",
+      "descriptionZh": "茶饮咖啡、风味零食、健康代餐、调味品与特色农产。",
+      "marketingModeId": "cross_border_beauty",
+      "coreValueAngles": ["地道风味层次", "配料简洁透明", "便捷冲泡或即食场景", "礼赠与日常分享感"],
+      "typicalPainPoints": ["配料复杂负担重", "口味过于甜腻", "包装不便携带保存"],
+      "complianceCautions": ["避免保健治疗功效暗示，注意各国清真/过敏原标注习惯"]
+    },
+    {
+      "id": "education_training",
+      "nameZh": "教育培训",
+      "nameEn": "Education & Training",
+      "descriptionZh": "语言学习、职业技能、在线课程、实操训练营与学习工具。",
+      "marketingModeId": "personal_ip",
+      "coreValueAngles": ["清晰学习路径与拆解", "碎片时间可执行练习", "真实场景应用能力", "持续反馈与复盘机制"],
+      "typicalPainPoints": ["学完记不住不会用", "资料零散难坚持", "缺乏实操案例"],
+      "complianceCautions": ["严禁包过、保涨薪、速成月入过万等违规承诺"]
+    },
+    {
+      "id": "software_ai",
+      "nameZh": "软件与 AI 工具",
+      "nameEn": "Software & AI Tools",
+      "descriptionZh": "SaaS 协作、自动化效率工具、AI 辅助工作台与开发者产品。",
+      "marketingModeId": "ai_saas",
+      "coreValueAngles": ["减少重复手工操作", "清晰可控的工作流输出", "低学习成本快速上手", "数据本地化或透明可控"],
+      "typicalPainPoints": ["工具割裂反复切换", "生成内容不可控需大量返工", "隐私与订阅成本顾虑"],
+      "complianceCautions": ["不夸大自动化替代率，诚实区分规则引擎与大模型边界"]
+    },
+    {
+      "id": "travel_lifestyle",
+      "nameZh": "旅游与生活方式",
+      "nameEn": "Travel & Lifestyle",
+      "descriptionZh": "精品民宿、户外露营、旅行路线、城市慢生活与居家好物。",
+      "marketingModeId": "personal_ip",
+      "coreValueAngles": ["松弛感与真实体验细节", "在地文化与小众动线", "实用攻略减少踩坑", "情绪治愈与视觉氛围"],
+      "typicalPainPoints": ["网红滤镜过度落差大", "行程赶路疲惫", "攻略信息过时"],
+      "complianceCautions": ["价格、开放时间与设施条件需提醒以实地为准"]
+    },
+    {
+      "id": "business_services",
+      "nameZh": "商业服务",
+      "nameEn": "Business Services",
+      "descriptionZh": "跨境物流、财税合规、品牌设计、供应链咨询与企业外包。",
+      "marketingModeId": "foreign_trade_home",
+      "coreValueAngles": ["透明流程与交付节点", "降低试错与沟通成本", "行业经验与风险前置", "定制化响应机制"],
+      "typicalPainPoints": ["隐性收费多", "跨时区响应慢", "方案空泛无法落地"],
+      "complianceCautions": ["不保证绝对审批通过率或法律免责结论"]
+    },
+    {
+      "id": "personal_brand",
+      "nameZh": "个人品牌",
+      "nameEn": "Personal Brand & Creator",
+      "descriptionZh": "创始人 IP、垂直专家、出海博主与知识创作者内容矩阵。",
+      "marketingModeId": "personal_ip",
+      "coreValueAngles": ["清晰视角与独立判断", "真实复盘与干货框架", "有温度的沟通风格", "持续稳定的垂直价值"],
+      "typicalPainPoints": ["内容泛泛而谈没记忆点", "营销味过重掉粉", "多平台同步精力分散"],
+      "complianceCautions": ["不虚构履历、营收数据或客户背书"]
+    },
+    {
+      "id": "other",
+      "nameZh": "其他行业",
+      "nameEn": "General / Other",
+      "descriptionZh": "通用商业产品、本地生活、文创礼品及跨界创新项目。",
+      "coreValueAngles": ["核心价值清晰直达", "目标场景精准匹配", "真实差异与可信表达", "友好顺滑的行动引导"],
+      "typicalPainPoints": ["卖点堆砌无重点", "自嗨式表达缺少受众视角"],
+      "complianceCautions": ["坚持基于事实表达，避免绝对化最高级用词"]
+    }
+  ]
+}
